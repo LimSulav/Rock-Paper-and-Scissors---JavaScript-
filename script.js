@@ -36,10 +36,12 @@ function playRound(humanChoice, computerChoice){
             console.log("You Lose!")
         
     }
+    console.log(combinedChoice);
 }
 
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
+const humanSelection = getHumanChoice().trim();
+const computerSelection = getComputerChoice().trim();
+
 
 playRound(humanSelection, computerSelection);
 
@@ -49,5 +51,5 @@ playRound(humanSelection, computerSelection);
 // let humanScore = 0;
 // let ComputerScore = 0;
 
-console.log(getComputerChoice());
-// console.log(getHumanChoice());
+
+
